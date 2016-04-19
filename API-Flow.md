@@ -7,7 +7,7 @@ No description format is perfect, and each implements *that sweet feature* bette
 
 API-Flow is an open source initiative led by **Paw** that currently supports **cURL, Swagger, RAML and Postman files** as inputs and **no format** as output. It will be available as a CLI through npm, as well as a Web service. 
 
-## Installation
+## Installation (Not yet available)
 Installing API-Flow CLI is as simple as it gets:
 ```
 npm install api-flow -g
