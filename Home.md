@@ -19,7 +19,7 @@ npm install api-flow --save
 ```
 
 ## Table of Contents
-### Core Model
+### [Core Model](https://github.com/luckymarmot/API-Flow/wiki/Core-Model)
 **Core Structure components**
 * Context
 * Group
