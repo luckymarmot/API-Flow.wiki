@@ -2,6 +2,7 @@
 
 ### Import
 ```js
+/* if in src/ */
 import { Group } from './models/Utils'
 ```
 
