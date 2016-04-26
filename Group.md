@@ -1,5 +1,10 @@
 **Group** components serve as architectural elements that allow nesting. They contain three fields named id, name, and children. Although the `Group.children` can accept objects of any type, there are non-enforced restrictions on what should be used.
 
+### Import
+```js
+import { Group } from './models/Utils'
+```
+
 ### Interface
 
 Group extends Immutable.Record using the following pattern:
@@ -32,7 +37,7 @@ In addition to these fields, `Group` also provides a function that can help mani
 import groups from './samples/group-examples'
 import Requests from './samples/request-examples'
 
-import Group from './models/Utils'
+import { Group } from './models/Utils'
 
 let group = new Group({
     id: '1c381885-87ac-4e4f-9fcc-b8482164e43e'
