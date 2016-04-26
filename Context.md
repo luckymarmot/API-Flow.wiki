@@ -38,9 +38,18 @@ import environmentsList from './samples/environments-examples'
 
 import Context from './models/Core'
 
-const context = new Context({
+let context = new Context({
     group: groups[0]
     schema: schemas[0]
     environments: environmentsList[0]
 })
+
+context = context
+    .set('group', group[1])
+    .set('schema', group[1])
+    .set('environments', environmentsList[1])
+
+context = context
+    .mergeEnvironments(environmentsList[2])
+    .mergeGroup(group[2])
 ```
