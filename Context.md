@@ -1,5 +1,11 @@
 **Context** components acts as containers for all the other components of API-Flow's modeling suite. They contain three critical subcomponents named `schema`, `group`, and `environments`. By design, `Parsers` are expected to return a `Context` object that can then be used by the `Serializers`.
 
+### Import
+```js
+/* if in src/ */
+import Context from './models/Core'
+```
+
 ### Interface
 
 Context extends Immutable.Record using the following pattern:
@@ -13,7 +19,7 @@ Class Context extends Immutable.Record({
 
 #### Fields
 ##### Context.group
-- `Context.group` expects a **Group**, which should contain all the **Requests**, nested based on their relative path. For more information on groups or requests, check their respective documentation.
+- `Context.group` expects a [**Group**](https://github.com/luckymarmot/API-Flow/wiki/Group), which should contain all the **Requests**, nested based on their relative path. For more information on groups or requests, check their respective documentation.
 
 ##### Context.schema
 - `Context.schema` expects a **Schema** containing all the definitions required by the **Requests**. In Practice, **Schema References** will degrade nicely in case of a missing schema in `Context.schema`.
