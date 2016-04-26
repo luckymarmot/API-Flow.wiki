@@ -20,30 +20,58 @@ npm install api-flow --save
 
 ## Table of Contents
 ### Core Model
-**Structure components**
-* RequestContext
-* Schema
-* SchemaReference
-* Environment
-* EnvironmentReference
+**Core Structure components**
+* Context
 * Group
+* Schema
+* Environment
 * Request
 * Response
+* Body
+* Parameter
+* ParameterContainer
 
 **Authentication**
-* BasicAuth
-* DigestAuth
-* NTLMAuth
-* NegotiateAuth
-* ApiKeyAuth
-* OAuth1Auth
-* OAuth2Auth
-* AWSSig4Auth
-* HawkAuth
+* Basic
+* Digest
+* NTLM
+* Negotiate
+* ApiKey
+* OAuth1
+* OAuth2
+* AWSSig4
+* Hawk
+
+**References**
+* Reference
+* FileReference
+* SchemaReference
+* JSONReference
+* RemoteReference
+* URIReference
+
+**Constraints**
+* Constraint
+* MultipleOf
+* Maximum
+* ExclusiveMaximum
+* Minimum
+* ExclusiveMinimum
+* MaximumLength
+* MinimumLength
+* Pattern
+* MaximumItems
+* MinimumItems
+* UniqueItems
+* MaximumProperties
+* MinimumProperties
+* Enum
 
 **Miscellaneous**
-* KeyValue
-* FileReference
+* URL
+* Info
+* Contact
+* License
 
 ### Importers
 * BaseImporter
@@ -52,7 +80,13 @@ npm install api-flow --save
 * Postman
 * RAML
 
-### Exporters
+### Parsers
+* Swagger
+* RAML
+* cURL
+* Postman
+
+### Serializers
 **Paw**
 * BaseExporter
 * cURL
