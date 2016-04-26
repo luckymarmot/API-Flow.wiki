@@ -73,13 +73,6 @@ npm install api-flow --save
 * Contact
 * License
 
-### Importers
-* BaseImporter
-* cURL
-* Swagger
-* Postman
-* RAML
-
 ### Parsers
 * Swagger
 * RAML
