@@ -7,5 +7,5 @@ The core structure components represent the critical models of API-Flow. They ar
 - Request
 - Response
 - Body
-- Parameter
+- [Parameter](https://github.com/luckymarmot/API-Flow/wiki/Parameter)
 - ParameterContainer
