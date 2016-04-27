@@ -28,7 +28,7 @@ npm install api-flow --save
 * Request
 * Response
 * Body
-* Parameter
+* [Parameter](https://github.com/luckymarmot/API-Flow/wiki/Parameter)
 * ParameterContainer
 
 **Authentication**
