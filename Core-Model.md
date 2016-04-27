@@ -13,7 +13,7 @@ This core model can be broken into several model components:
 * Response
 * Body
 * [Parameter](https://github.com/luckymarmot/API-Flow/wiki/Parameter)
-* ParameterContainer
+* [ParameterContainer](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer)
 
 **Authentication**
 * Basic
