@@ -36,7 +36,7 @@ In addition to these fields, `Group` also provides a function that can help mani
 ### Example
 ```js
 import groups from './samples/group-examples'
-import Requests from './samples/request-examples'
+import requests from './samples/request-examples'
 
 import { Group } from './models/Utils'
 
