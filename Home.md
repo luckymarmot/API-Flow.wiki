@@ -25,7 +25,7 @@ npm install api-flow --save
 * [Group](https://github.com/luckymarmot/API-Flow/wiki/Group)
 * Schema
 * Environment
-* Request
+* [Request](https://github.com/luckymarmot/API-Flow/wiki/Request)
 * [Response](https://github.com/luckymarmot/API-Flow/wiki/Response)
 * [Body](https://github.com/luckymarmot/API-Flow/wiki/Body)
 * [Parameter](https://github.com/luckymarmot/API-Flow/wiki/Parameter)
