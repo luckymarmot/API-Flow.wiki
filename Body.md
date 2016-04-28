@@ -1,4 +1,4 @@
-A **Body** component represents an environment that can be used in a **Request**. A body has two fields, type and constraints. The constraints the body defines are used to filter a **ParameterContainer** so that all the **Parameters** it contains are valid in the environment Body represents.
+A **Body** component represents an environment that can be used in a **Request**. A body has two fields, type and constraints. The constraints the body defines are used to filter a [**ParameterContainer**](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer) so that all the [**Parameters**](https://github.com/luckymarmot/API-Flow/wiki/Parameter) it contains are valid in the environment Body represents.
 
 The constraints defined in the Body are Parameters with the fields `key` and `value` that are set. For instance, a Parameter with `key: 'Content-Type', value: 'application/json'` is a valid constraint object for the Body.
 
@@ -29,7 +29,7 @@ Class Body extends Immutable.Record({
 In addition to these fields, `Group` also provides a function that can help manipulate its data:
 
 ##### filter
-- `Body.filter(parametersContainer)` filters the ParameterContainer's content based its validity against the List of Parameters defined in its `constraints` field. Internally, this methods calls its sister function in ParameterContainer, `paramContainer.filter(this.get('constraints'))`. For more information on the behavior of `ParameterContainer.filter`, pleqse read the [corresponding section](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer#filter) in ParameterContainer. 
+- `Body.filter(parametersContainer)` filters the ParameterContainer's content based its validity against the List of Parameters defined in its `constraints` field. Internally, this methods calls its sister function in ParameterContainer, `paramContainer.filter(this.get('constraints'))`. For more information on the behavior of `ParameterContainer.filter`, please read the [corresponding section](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer#filter) in ParameterContainer. 
 
 ### Example
 Please note that this example is abstract, and is there purely to represent the different interactions with `Body`. The data may be non-sensical.
