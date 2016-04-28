@@ -1,4 +1,4 @@
-A **ParameterContainer** component represents the ensemble of [**Parameters**](https://github.com/luckymarmot/API-Flow/wiki/Parameter) that can be used in a **Request**. A container splits the parameters in different fields depending on their location in an HTTP Request, namely headers, queries, and body. It also has a few helpers to simplify the management of these Parameters.
+A **ParameterContainer** component represents the ensemble of [**Parameters**](https://github.com/luckymarmot/API-Flow/wiki/Parameter) that can be used in a [**Request**](https://github.com/luckymarmot/API-Flow/wiki/Request). A container splits the parameters in different fields depending on their location in an HTTP Request, namely headers, queries, and body. It also has a few helpers to simplify the management of these Parameters.
 
 ### Import
 ```js
