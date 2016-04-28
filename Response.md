@@ -1,4 +1,4 @@
-A **Response** component represents a possible response by the server to a [**Request**](https://github.com/luckymarmot/API-Flow/wiki/Request). A Response has a few fields, named code, description, parameters, and bodies. Its core structure is very similar to that of a Request, using a [**ParameterContainer**](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer) and a List of [**Body**](https://github.com/luckymarmot/API-Flow/wiki/Body)
+A **Response** component represents a possible response by the server to a [**Request**](https://github.com/luckymarmot/API-Flow/wiki/Request). A Response has a few fields, named code, description, parameters, and bodies. Its core structure is very similar to that of a Request, using a [**ParameterContainer**](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer) and a List of [**Body**](https://github.com/luckymarmot/API-Flow/wiki/Body).
 
 ### Import
 ```js
