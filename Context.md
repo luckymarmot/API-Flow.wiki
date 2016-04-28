@@ -19,10 +19,10 @@ Class Context extends Immutable.Record({
 
 #### Fields
 ##### Context.group
-- `Context.group` expects a [**Group**](https://github.com/luckymarmot/API-Flow/wiki/Group), which should contain all the **Requests**, nested based on their relative path. For more information on groups or requests, check their respective documentation.
+- `Context.group` expects a [**Group**](https://github.com/luckymarmot/API-Flow/wiki/Group), which should contain all the [**Requests**](https://github.com/luckymarmot/API-Flow/wiki/Request), nested based on their relative path. For more information on groups or requests, check their respective documentation.
 
 ##### Context.schema
-- `Context.schema` expects a **Schema** containing all the definitions required by the **Requests**. In Practice, **Schema References** will degrade nicely in case of a missing schema in `Context.schema`.
+- `Context.schema` expects a **Schema** containing all the definitions required by the [**Requests**](https://github.com/luckymarmot/API-Flow/wiki/Request). In Practice, **Schema References** will degrade nicely in case of a missing schema in `Context.schema`.
 
 ##### Context.environments
 - `Context.environments` expects a list of **Environment** components.
