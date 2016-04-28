@@ -26,7 +26,7 @@ Class Body extends Immutable.Record({
 - `Body.constraints` expects an [Immutable.List](https://facebook.github.io/immutable-js/docs/#/List) of `Parameters`. These Parameters should all have their `key` and `value` fields set.
 
 #### Methods
-In addition to these fields, `Group` also provides a function that can help manipulate its data:
+In addition to these fields, `Body` also provides a function that can help manipulate its data:
 
 ##### filter
 - `Body.filter(parametersContainer)` filters the ParameterContainer's content based its validity against the List of Parameters defined in its `constraints` field. Internally, this methods calls its sister function in ParameterContainer, `paramContainer.filter(this.get('constraints'))`. For more information on the behavior of `ParameterContainer.filter`, please read the [corresponding section](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer#filter) in ParameterContainer. 
