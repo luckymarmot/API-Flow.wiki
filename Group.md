@@ -25,7 +25,7 @@ Class Group extends Immutable.Record({
 - `Group.name` expects either `null` or a name in a `String` format. There isn't a uniqueness constraint on the `Group.name` among Groups, however we strongly encourage people to design their parsers in a way that ensures uniqueness of the name, as this facilitates debugging, and API-Flow was built using name as identifiers instead of ids for legacy reasons.
 
 ##### Group.children
-- `Group.children` expects an [Immutable.OrderedMap](https://facebook.github.io/immutable-js/docs/#/OrderedMap) of either **Group** or **Request** objects. We recommend using the `Group.id` or `Request.id` fields if they are available as keys for the OrderedMap.
+- `Group.children` expects an [Immutable.OrderedMap](https://facebook.github.io/immutable-js/docs/#/OrderedMap) of either **Group** or [**Request**](https://github.com/luckymarmot/API-Flow/wiki/Request) objects. We recommend using the `Group.id` or `Request.id` fields if they are available as keys for the OrderedMap.
 
 #### Methods
 In addition to these fields, `Group` also provides a function that can help manipulate its data:
