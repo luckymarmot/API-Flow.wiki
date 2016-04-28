@@ -71,7 +71,7 @@ Class Parameter extends Immutable.Record({
 - `Parameter.externals` expects an [Immutable.List](https://facebook.github.io/immutable-js/docs/#/List) of **Parameters**. It defines the environments/contexts in which the `Parameter` should be used. A more detailed explanation of why Parameters are used instead of Constraints for externals can be found in the section Internals and Externals manipulation.
 
 #### Methods
-In addition to these fields, `Group` also provides a function that can help manipulate its data:
+In addition to these fields, `Parameter` also provides a function that can help manipulate its data:
 
 ##### generate
 - `Parameter.generate(useDefault)` generates a **value** based on the `value`, `type`, `format` and `internals` of a `Parameter`. If `useDefault` is set to `true`, then the Parameter will use its `value` field if it is defined; otherwise, it will use `internals` to define the set of constraints under which it should generate the data
