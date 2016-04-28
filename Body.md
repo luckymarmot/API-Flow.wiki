@@ -1,4 +1,4 @@
-A **Body** component represents an environment that can be used in a **Request**. A body has two fields, type and constraints. The constraints the body defines are used to filter a [**ParameterContainer**](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer) so that all the [**Parameters**](https://github.com/luckymarmot/API-Flow/wiki/Parameter) it contains are valid in the environment Body represents.
+A **Body** component represents an environment that can be used in a [**Request**](https://github.com/luckymarmot/API-Flow/wiki/Request). A body has two fields, type and constraints. The constraints the body defines are used to filter a [**ParameterContainer**](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer) so that all the [**Parameters**](https://github.com/luckymarmot/API-Flow/wiki/Parameter) it contains are valid in the environment Body represents.
 
 The constraints defined in the Body are Parameters with the fields `key` and `value` that are set. For instance, a Parameter with `key: 'Content-Type', value: 'application/json'` is a valid constraint object for the Body.
 
