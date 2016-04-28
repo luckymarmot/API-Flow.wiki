@@ -28,7 +28,7 @@ Class ParameterContainer extends Immutable.Record({
 - `ParameterContainer.body` expects an [Immutable.List](https://facebook.github.io/immutable-js/docs/#/List) of `Parameters`. These Parameters should all be located in the body section of an HTTP request.
 
 #### Methods
-In addition to these fields, `Group` also provides a function that can help manipulate its data:
+In addition to these fields, `ParameterContainer` also provides a function that can help manipulate its data:
 
 ##### getHeadersSet
 - `ParameterContainer.getHeadersSet()` returns an Immutable.OrderedMap of `Parameters` based on their `key`. If multiple Parameters share the same key, the last Parameter with that key in `ParameterContainer.headers` will override the others.
