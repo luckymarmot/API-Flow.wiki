@@ -1,4 +1,4 @@
-**API** components acts as containers for all the other components of API-Flow's modeling suite. They contain two critical subcomponents named `group`, and `references`. By design, **Parsers** are expected to return an `API` object that can then be used by the **Resolvers** and **Serializers**.
+**API** components act as containers for all the other components of API-Flow's modeling suite. They contain two critical subcomponents named `group`, and `references`. By design, **Parsers** are expected to return an `API` object that can then be used by the **Resolvers** and **Serializers**.
 
 ### Import
 ```js
