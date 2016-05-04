@@ -21,7 +21,7 @@ Class API extends Immutable.Record({
 - `API.group` expects a [**Group**](https://github.com/luckymarmot/API-Flow/wiki/Group), which should contain all the [**Requests**](https://github.com/luckymarmot/API-Flow/wiki/Request), nested based on their relative path. For more information on groups or requests, check their respective documentation.
 
 ##### API.references
-- `API.references` expects a **ReferenceContainer** containing all the references required by the [**Requests**](https://github.com/luckymarmot/API-Flow/wiki/Request). In Practice, **References** will degrade nicely in case of a missing resolution.
+- `API.references` expects a [**ReferenceContainer**](https://github.com/luckymarmot/API-Flow/wiki/ReferenceContainer) containing all the references required by the [**Requests**](https://github.com/luckymarmot/API-Flow/wiki/Request). In Practice, [**References**](https://github.com/luckymarmot/API-Flow/wiki/Reference) will degrade nicely in case of a missing resolution.
 
 #### Methods
 In addition to these fields, `API` also provides functions that can help manipulate its data:
