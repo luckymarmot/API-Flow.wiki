@@ -3,7 +3,7 @@ A **ReferenceContainer** component acts as a central component that lists all th
 ### Import
 ```js
 /* if in src/ */
-import { ReferenceContainer } from './models/Reference'
+import { ReferenceContainer } from './models/Core'
 ```
 
 ### Interface
@@ -36,7 +36,7 @@ Please note that this example is abstract, and is there purely to represent the 
 import references from './samples/references-examples'
 import referenceCaches from './samples/reference-caches-examples'
 
-import { ReferenceContainer } from './models/Reference'
+import { ReferenceContainer } from './models/Core'
 
 let container = new ReferenceContainer({
     cache: new Immutable.OrderedMap({
