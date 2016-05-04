@@ -18,8 +18,7 @@ Class Reference extends Immutable.Record({
     uri: null,
     resolved: false,
     value: null,
-    description: null,
-    cache: new Immutable.OrderedMap()
+    description: null
 })
 ```
 
