@@ -21,15 +21,15 @@ npm install api-flow --save
 ## Table of Contents
 ### [Core Model](https://github.com/luckymarmot/API-Flow/wiki/Core-Model)
 [**Core Structure components**](https://github.com/luckymarmot/API-Flow/wiki/Core-Structure-Components)
-* [Context](https://github.com/luckymarmot/API-Flow/wiki/Context)
+* [API](https://github.com/luckymarmot/API-Flow/wiki/API)
 * [Group](https://github.com/luckymarmot/API-Flow/wiki/Group)
-* Schema
-* Environment
 * [Request](https://github.com/luckymarmot/API-Flow/wiki/Request)
 * [Response](https://github.com/luckymarmot/API-Flow/wiki/Response)
 * [Body](https://github.com/luckymarmot/API-Flow/wiki/Body)
 * [Parameter](https://github.com/luckymarmot/API-Flow/wiki/Parameter)
 * [ParameterContainer](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer)
+* [Reference](https://github.com/luckymarmot/API-Flow/wiki/ReferenceContainer)
+* [ReferenceContainer](https://github.com/luckymarmot/API-Flow/wiki/Reference)
 
 **Authentication**
 * Basic
@@ -79,6 +79,19 @@ npm install api-flow --save
 * cURL
 * Postman
 
+### Resolvers
+* Resolver
+
+**Node**
+* RemoteResolver
+* FileResolver
+* JSONResolver
+* XMLResolver
+
+**Web**
+
+**Paw**
+
 ### Serializers
 **Paw**
 * BaseExporter
@@ -88,6 +101,7 @@ npm install api-flow --save
 * RAML
 
 **Others**
+* BaseSerializer
 * cURL
 * Swagger
 * Postman
