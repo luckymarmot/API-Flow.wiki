@@ -22,7 +22,7 @@ Class ReferenceCache extends Immutable.Record({
 - `ReferenceCache.cached` expects a [**Reference**](https://github.com/luckymarmot/API-Flow/wiki/Reference). This Reference is also stored in `ReferenceCache.resolved.initial`
 
 ##### ReferenceCache.resolved
-- `ReferenceCache.resolved` expects an [Immutable.OrderedMap]() that contains all the resolved depths. This Reference is also stored in `ReferenceCache.resolved[-1]`.
+- `ReferenceCache.resolved` expects an [Immutable.OrderedMap]() that contains all the resolved depths. This Reference is also virtually stored in `ReferenceCache.resolved[-1]`.
 
 ##### ReferenceCache.final
 - `ReferenceCache.final` expects either a `Number` or `null` depending on whether the full resolution of the `ReferenceCache.cached` was achieved. It represents the depth at which the resolution is final.
