@@ -28,8 +28,7 @@ npm install api-flow --save
 * [Body](https://github.com/luckymarmot/API-Flow/wiki/Body)
 * [Parameter](https://github.com/luckymarmot/API-Flow/wiki/Parameter)
 * [ParameterContainer](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer)
-* [Reference](https://github.com/luckymarmot/API-Flow/wiki/ReferenceContainer)
-* [ReferenceContainer](https://github.com/luckymarmot/API-Flow/wiki/Reference)
+* [ReferenceContainer](https://github.com/luckymarmot/API-Flow/wiki/ReferenceContainer)
 
 **Authentication**
 * Basic
@@ -43,7 +42,7 @@ npm install api-flow --save
 * Hawk
 
 **References**
-* Reference
+* [Reference](https://github.com/luckymarmot/API-Flow/wiki/Reference)
 * FileReference
 * SchemaReference
 * JSONReference
