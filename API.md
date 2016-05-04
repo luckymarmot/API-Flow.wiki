@@ -27,7 +27,7 @@ Class API extends Immutable.Record({
 In addition to these fields, `API` also provides functions that can help manipulate its data:
 
 ##### mergeGroup
-- `API.mergeGroup(group)` merges two **Groups** together based on their keys. Keys of `API.group` that are shared with `group` are overridden by the values from `group`.
+- `API.mergeGroup(group)` merges two [**Groups**](https://github.com/luckymarmot/API-Flow/wiki/Group) together based on their keys. Keys of `API.group` that are shared with `group` are overridden by the values from `group`.
 
 ### Example
 ```js
