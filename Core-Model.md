@@ -7,13 +7,13 @@ This core model can be broken into several model components:
 [**Core Structure components**](https://github.com/luckymarmot/API-Flow/wiki/Core-Structure-Components)
 * [API](https://github.com/luckymarmot/API-Flow/wiki/API)
 * [Group](https://github.com/luckymarmot/API-Flow/wiki/Group)
-* Schema
-* Environment
 * [Request](https://github.com/luckymarmot/API-Flow/wiki/Request)
 * [Response](https://github.com/luckymarmot/API-Flow/wiki/Response)
 * [Body](https://github.com/luckymarmot/API-Flow/wiki/Body)
 * [Parameter](https://github.com/luckymarmot/API-Flow/wiki/Parameter)
 * [ParameterContainer](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer)
+* [Reference](https://github.com/luckymarmot/API-Flow/wiki/Reference)
+* [ReferenceContainer](https://github.com/luckymarmot/API-Flow/wiki/ReferenceContainer)
 
 **Authentication**
 * Basic
