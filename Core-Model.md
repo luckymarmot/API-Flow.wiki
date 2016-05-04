@@ -12,7 +12,6 @@ This core model can be broken into several model components:
 * [Body](https://github.com/luckymarmot/API-Flow/wiki/Body)
 * [Parameter](https://github.com/luckymarmot/API-Flow/wiki/Parameter)
 * [ParameterContainer](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer)
-* [Reference](https://github.com/luckymarmot/API-Flow/wiki/Reference)
 * [ReferenceContainer](https://github.com/luckymarmot/API-Flow/wiki/ReferenceContainer)
 
 **Authentication**
@@ -27,7 +26,7 @@ This core model can be broken into several model components:
 * Hawk
 
 **References**
-* Reference
+* [Reference](https://github.com/luckymarmot/API-Flow/wiki/Reference)
 * FileReference
 * SchemaReference
 * JSONReference
