@@ -19,25 +19,25 @@ Class ParameterContainer extends Immutable.Record({
 
 #### Fields
 ##### ParameterContainer.headers
-- `ParameterContainer.headers` expects an [Immutable.List](https://facebook.github.io/immutable-js/docs/#/List) of `Parameters`. These Parameters should all be located in the Header section of an HTTP request.
+- `ParameterContainer.headers` expects an [Immutable.List](https://facebook.github.io/immutable-js/docs/#/List) of [**Parameters**](https://github.com/luckymarmot/API-Flow/wiki/Parameter). These Parameters should all be located in the Header section of an HTTP request.
 
 ##### ParameterContainer.queries
-- `ParameterContainer.queries` an [Immutable.List](https://facebook.github.io/immutable-js/docs/#/List) of `Parameters`. These Parameters should all be located in the Query section of the url of an HTTP request. API-Flow follows the [rfc#3986](https://tools.ietf.org/html/rfc3986) for the definition of the different sections of a uri.
+- `ParameterContainer.queries` an [Immutable.List](https://facebook.github.io/immutable-js/docs/#/List) of [**Parameters**](https://github.com/luckymarmot/API-Flow/wiki/Parameter). These Parameters should all be located in the Query section of the url of an HTTP request. API-Flow follows the [rfc#3986](https://tools.ietf.org/html/rfc3986) for the definition of the different sections of a uri.
 
 ##### ParameterContainer.body
-- `ParameterContainer.body` expects an [Immutable.List](https://facebook.github.io/immutable-js/docs/#/List) of `Parameters`. These Parameters should all be located in the body section of an HTTP request.
+- `ParameterContainer.body` expects an [Immutable.List](https://facebook.github.io/immutable-js/docs/#/List) of [**Parameters**](https://github.com/luckymarmot/API-Flow/wiki/Parameter). These Parameters should all be located in the body section of an HTTP request.
 
 #### Methods
 In addition to these fields, `ParameterContainer` also provides a function that can help manipulate its data:
 
 ##### getHeadersSet
-- `ParameterContainer.getHeadersSet()` returns an Immutable.OrderedMap of `Parameters` based on their `key`. If multiple Parameters share the same key, the last Parameter with that key in `ParameterContainer.headers` will override the others.
+- `ParameterContainer.getHeadersSet()` returns an Immutable.OrderedMap of [**Parameters**](https://github.com/luckymarmot/API-Flow/wiki/Parameter) based on their `key`. If multiple Parameters share the same key, the last Parameter with that key in `ParameterContainer.headers` will override the others.
 
 ##### getUrlParams
 - `ParameterContainer.getUrlParams(generateIfNotExist)` returns a `string` that transforms the list of Parameters in `ParameterContainer.queries` into a string that follows the definition of the query structure, as described in [rfc#3986](https://tools.ietf.org/html/rfc3986#section-3.4.), for example: `?key=value1&second=value2`
 
 ##### filter
-- `ParameterContainer.filter(_parameters_)` filters its content based their validity against the List of Parameters `_parameters_`. Internally, this means that each Parameter in the ParameterContainer calls its `isValid` method against each of the parameters in `_parameters_`. If the `Parameter` is valid against all of `_parameters_`, it is included in the resulting `ParameterContainer`, otherwise it is discarded. This allows the generation on the fly of `ParameterContainers` that match specific environments, as to easily construct **Requests**.
+- `ParameterContainer.filter(_parameters_)` filters its content based their validity against the List of Parameters `_parameters_`. Internally, this means that each Parameter in the ParameterContainer calls its `isValid` method against each of the parameters in `_parameters_`. If the [**Parameter**](https://github.com/luckymarmot/API-Flow/wiki/Parameter) is valid against all of `_parameters_`, it is included in the resulting `ParameterContainer`, otherwise it is discarded. This allows the generation on the fly of `ParameterContainers` that match specific environments, as to easily construct [**Requests**](https://github.com/luckymarmot/API-Flow/wiki/Request).
 
 ### Example
 Please note that this example is abstract, and is there purely to represent the different interactions with `ParameterContainer`. The data may be non-sensical.
