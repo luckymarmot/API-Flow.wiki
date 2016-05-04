@@ -7,5 +7,4 @@ The core structure components represent the critical models of API-Flow. They ar
 - [Body](https://github.com/luckymarmot/API-Flow/wiki/Body)
 - [Parameter](https://github.com/luckymarmot/API-Flow/wiki/Parameter)
 - [ParameterContainer](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer)
-- [Reference](https://github.com/luckymarmot/API-Flow/wiki/Reference)
 - [ReferenceContainer](https://github.com/luckymarmot/API-Flow/wiki/ReferenceContainer)
