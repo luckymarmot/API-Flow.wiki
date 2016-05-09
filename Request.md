@@ -12,7 +12,7 @@ import { Request } from './models/Core'
 
 Request extends Immutable.Record using the following pattern:
 ```js
-Class Request extends Immutable.Record({
+class Request extends Immutable.Record({
     id: null,
     name: null,
     description: null,
