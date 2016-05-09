@@ -10,7 +10,7 @@ import { ReferenceCache } from './models/Reference'
 
 ReferenceCache extends Immutable.Record using the following pattern:
 ```js
-Class ReferenceCache extends Immutable.Record({
+class ReferenceCache extends Immutable.Record({
     cached: null,
     resolved: new Immutable.OrderedMap(),
     final: null
