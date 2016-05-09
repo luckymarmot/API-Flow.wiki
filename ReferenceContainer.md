@@ -10,7 +10,7 @@ import { ReferenceContainer } from './models/Core'
 
 ReferenceContainer extends Immutable.Record using the following pattern:
 ```js
-Class ReferenceContainer extends Immutable.Record({
+class ReferenceContainer extends Immutable.Record({
     cache: new Immutable.OrderedMap()
 })
 ```
