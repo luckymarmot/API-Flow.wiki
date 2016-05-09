@@ -14,7 +14,7 @@ import { Reference } from './models/Reference'
 
 Reference extends Immutable.Record using the following pattern:
 ```js
-Class Reference extends Immutable.Record({
+class Reference extends Immutable.Record({
     uri: null,
     resolved: false,
     value: null,
