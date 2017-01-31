@@ -21,7 +21,7 @@ npm install api-flow --save
 ## Table of Contents
 ### [Core Model](https://github.com/luckymarmot/API-Flow/wiki/Core-Model)
 [**Core Structure components**](https://github.com/luckymarmot/API-Flow/wiki/Core-Structure-Components)
-* [API](https://github.com/luckymarmot/API-Flow/wiki/API)
+* [Api](https://github.com/luckymarmot/API-Flow/wiki/Api)
 * [Group](https://github.com/luckymarmot/API-Flow/wiki/Group)
 * [Request](https://github.com/luckymarmot/API-Flow/wiki/Request)
 * [Response](https://github.com/luckymarmot/API-Flow/wiki/Response)
