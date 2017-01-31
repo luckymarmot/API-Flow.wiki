@@ -1,51 +1,39 @@
-**API** components act as containers for all the other components of API-Flow's modeling suite. They contain two critical subcomponents named `group`, and `references`. By design, **Parsers** are expected to return an `API` object that can then be used by the **Resolvers** and **Serializers**.
+**Api** components act as containers for all the other components of API-Flow's modeling suite. They contain four  critical subcomponents named `resources`, `group`, `store` and `info`. By design, **Parsers** are expected to return an `Api` record that can then be used by the **Serializers**.
 
 ### Import
 ```js
 /* if in src/ */
-import API from './models/Core'
+import Api from './models/Api'
 ```
 
 ### Interface
 
-API extends Immutable.Record using the following pattern:
+Api extends Record using the following pattern:
 ```js
-Class API extends Immutable.Record({
+import { Record, OrderedMap } from 'immutable'
+import Store from './Store'
+import Info from './Info'
+
+const Api = Record({
+   resources: OrderedMap()
    group: null,
-   references: new ReferenceContainer()
+   store: new Store(),
+   info: new Info()
 })
 ```
 
 #### Fields
-##### API.group
-- `API.group` expects a [**Group**](https://github.com/luckymarmot/API-Flow/wiki/Group), which should contain all the [**Requests**](https://github.com/luckymarmot/API-Flow/wiki/Request), nested based on their relative path. For more information on groups or requests, check their respective documentation.
+##### Api.resources
+- `Api.resources` expects an **OrderedMap** of [**Resource**](https://github.com/luckymarmot/API-Flow/wiki/Resource), which should contain all the **Resources** of the API. This field is **required**.
 
-##### API.references
-- `API.references` expects a [**ReferenceContainer**](https://github.com/luckymarmot/API-Flow/wiki/ReferenceContainer) containing all the references required by the [**Requests**](https://github.com/luckymarmot/API-Flow/wiki/Request). In Practice, [**References**](https://github.com/luckymarmot/API-Flow/wiki/Reference) will degrade nicely in case of a missing resolution.
+##### Api.group
+- `Api.group` expects a [**Group**](https://github.com/luckymarmot/API-Flow/wiki/Group), which should contain **Groups** and **Resource ids**. The Resource ids must be the unique identifiers of the Resources stored in the `Api.resources` field. This allows the parser to pass the original structure to serializers that do not have a fixed structure for the requests (like Paw, Insomnia or Postman).
+
+##### Api.store
+- `Api.store` expects a [**Store**](https://github.com/luckymarmot/API-Flow/wiki/Store) containing all the shared objects that are used in the Api. This field is **required**.
+
+##### Api.info
+- `Api.info` expects an [**Info record**](https://github.com/luckymarmot/API-Flow/wiki/Info) that contains meta data pertaining to the Api itself, such as the name of the Api, its version, description, etc. This field is **required**.
 
 #### Methods
-In addition to these fields, `API` also provides functions that can help manipulate its data:
-
-##### mergeGroup
-- `API.mergeGroup(group)` merges two [**Groups**](https://github.com/luckymarmot/API-Flow/wiki/Group) together based on their keys. Keys of `API.group` that are shared with `group` are overridden by the values from `group`.
-
-### Example
-```js
-import groups from './samples/group-examples'
-import referenceContainers from './samples/referenceContainers-examples'
-
-import API from './models/Core'
-
-let context = new Context({
-    group: groups[0]
-    references: referenceContainers[0]
-})
-
-context = context
-    .set('group', group[1])
-    .set('references', referenceContainers[1])
-
-context = context
-    .mergeGroup(group[2])
-    .mergeGroup(group[3])
-```
+The `Api` record does not expose any methods.
