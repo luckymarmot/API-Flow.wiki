@@ -34,7 +34,7 @@ npm install api-flow --save
 
 **Miscellaneous**
 * Info
-* Contact
+* [Contact](https://github.com/luckymarmot/API-Flow/wiki/Contact)
 * License
 * URL
 
