@@ -58,7 +58,7 @@ import Constraint from './models/Constraint'
   cond.evaluate('hey') // false
   cond.evaluate('valid') // true
   cond.evaluate('long enough') // true
-  cond.toJSONSchema() // { minimumLength: 5 }
+  cond.toJSONSchema() // { minLength: 5 }
   ```
 - Constraint.MaximumLength
 
@@ -67,7 +67,7 @@ import Constraint from './models/Constraint'
   cond.evaluate('hey') // true
   cond.evaluate('valid') // true
   cond.evaluate('too long') // false
-  cond.toJSONSchema() // { maximumLength: 5 }
+  cond.toJSONSchema() // { maxLength: 5 }
   ```
 - Constraint.Pattern
 
@@ -75,6 +75,7 @@ import Constraint from './models/Constraint'
   const cond = new Constraint.Pattern('^[a-f0-9]*$')
   cond.evaluate('deadbeef') // true
   cond.evaluate('not an hexadecimal string') // false
+  cond.toJSONSchema() // { pattern: '^[a-f0-9]*$' }
   ```
 - Constraint.MinimumItems
 
@@ -83,6 +84,7 @@ import Constraint from './models/Constraint'
   cond.evaluate([ 1, 2, 3 ]) // false
   cond.evaluate([ 1, 2, 3, 4 ]) // true
   cond.evaluate([ 1, 2, 3, 4, 5]) // true
+  cond.toJSONSchema() // { minItems: 4 }
   ```
 - Constraint.MaximumItems
 
@@ -91,6 +93,7 @@ import Constraint from './models/Constraint'
   cond.evaluate([ 1, 2, 3 ]) // true
   cond.evaluate([ 1, 2, 3, 4 ]) // true
   cond.evaluate([ 1, 2, 3, 4, 5 ]) // false
+  cond.toJSONSchema() // { maxItems: 4 }
   ```
 - Constraint.UniqueItems
 
@@ -98,6 +101,7 @@ import Constraint from './models/Constraint'
   const cond = new Constraint.UniqueItems(true)
   cond.evaluate([ 1, 2, 3, 2 ]) // false
   cond.evaluate([ 1, 2, 3, 4, 5 ]) // true
+  cond.toJSONSchema() // { uniqueItems: true }
   ```
 - Constraint.MinimumProperties
 
@@ -106,6 +110,7 @@ import Constraint from './models/Constraint'
   cond.evaluate({ a: 123, b: 321, c: 234 }) // false
   cond.evaluate({ a: 123, b: 321, c: 234, d: 432 }) // true
   cond.evaluate({ a: 123, b: 321, c: 234, d: 432, e: 345 }) // true
+  cond.toJSONSchema() // { minProperties: 4 }
   ```
 - Constraint.MaximumProperties
 
@@ -114,6 +119,7 @@ import Constraint from './models/Constraint'
   cond.evaluate({ a: 123, b: 321, c: 234 }) // true
   cond.evaluate({ a: 123, b: 321, c: 234, d: 432 }) // true
   cond.evaluate({ a: 123, b: 321, c: 234, d: 432, e: 345 }) // false
+  cond.toJSONSchema() // { maxProperties: 4 }
   ```
 - Constraint.Enum
 
@@ -122,6 +128,7 @@ import Constraint from './models/Constraint'
   cond.evaluate('abc') // true
   cond.evaluate(23) // true
   cond.evaluate('not in the list') // false
+  cond.toJSONSchema() // { enum: [ 'abc', 23, 'something' ] }
   ```
 - Constraint.JSONSchema
 
@@ -130,6 +137,7 @@ import Constraint from './models/Constraint'
   cond.evaluate('abc') // true
   cond.evaluate('def') // true
   cond.evaluate('fgh') // **true**
+  cond.toJSONSchema() // { type: 'string', enum: [ 'abc', 'def' ] }
   ```
   Note: JSON Schema validation is not yet implemented in API-Flow, and therefore the `evaluate` method will return true regardless of what is passed to it.
 - Constraint.XMLSchema
@@ -139,5 +147,39 @@ import Constraint from './models/Constraint'
   cond.evaluate('abc') // true
   cond.evaluate('def') // true
   cond.evaluate('fgh') // **true**
+  cond.toJSONSchema() // { x-xml: "..." }
   ```
   Note: XML Schema validation is not yet implemented in API-Flow, and therefore the `evaluate` method will return true regardless of what is passed to it.
+
+### Creating a new Constraint
+It is possible to create custom constraints to extend the current model.
+
+#### Example
+```js
+import Constraint from './models/Constraint'
+
+class CubeIsSmallerThanConstraint extends Constraint.Constraint {
+  constructor(value) {
+    const instance = {
+      _model: new Model({
+        name: 'cube-smaller.constraint.models',
+        version: '0.1.0'
+      }),
+      name: 'x-cube-smaller',
+      value: value,
+      expression: d => {
+        if (typeof value !== 'number') {
+          return false
+        }
+        return d*d*d <= value
+      }
+    }
+  }
+}
+
+const cond = new CubeIsSmallerThanConstraint(1000)
+cond.evaluate(5) // true
+cond.evaluate(10) // true
+cond.evaluate(15) // false
+cond.toJSONSchema() // { 'x-cube-smaller': 1000 }
+```
