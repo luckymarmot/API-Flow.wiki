@@ -22,6 +22,8 @@ npm install api-flow --save
 ### [Core Model](https://github.com/luckymarmot/API-Flow/wiki/Core-Model)
 [**Core Structure components**](https://github.com/luckymarmot/API-Flow/wiki/Core-Structure-Components)
 * [Api](https://github.com/luckymarmot/API-Flow/wiki/Api)
+* [Auth](https://github.com/luckymarmot/API-Flow/wiki/Authentication)
+* [Constraint](https://github.com/luckymarmot/API-Flow/wiki/Constraints)
 * [Group](https://github.com/luckymarmot/API-Flow/wiki/Group)
 * [Request](https://github.com/luckymarmot/API-Flow/wiki/Request)
 * [Response](https://github.com/luckymarmot/API-Flow/wiki/Response)
@@ -30,47 +32,11 @@ npm install api-flow --save
 * [ParameterContainer](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer)
 * [ReferenceContainer](https://github.com/luckymarmot/API-Flow/wiki/ReferenceContainer)
 
-[**Authentication**](https://github.com/luckymarmot/API-Flow/wiki/Authentication)
-* Basic
-* Digest
-* NTLM
-* Negotiate
-* ApiKey
-* OAuth1
-* OAuth2
-* AWSSig4
-* Hawk
-
-**References**
-* [Reference](https://github.com/luckymarmot/API-Flow/wiki/Reference)
-* FileReference
-* SchemaReference
-* JSONReference
-* RemoteReference
-* URIReference
-
-**Constraints**
-* Constraint
-* MultipleOf
-* Maximum
-* ExclusiveMaximum
-* Minimum
-* ExclusiveMinimum
-* MaximumLength
-* MinimumLength
-* Pattern
-* MaximumItems
-* MinimumItems
-* UniqueItems
-* MaximumProperties
-* MinimumProperties
-* Enum
-
 **Miscellaneous**
-* URL
 * Info
 * Contact
 * License
+* URL
 
 ### Parsers
 * Swagger
