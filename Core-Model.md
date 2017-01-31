@@ -5,7 +5,7 @@ The core models of API-Flow are extensions of immutable records as designed in [
 This core model can be broken into several model components:
 
 [**Core Structure components**](https://github.com/luckymarmot/API-Flow/wiki/Core-Structure-Components)
-* [API](https://github.com/luckymarmot/API-Flow/wiki/API)
+* [Api](https://github.com/luckymarmot/API-Flow/wiki/Api)
 * [Group](https://github.com/luckymarmot/API-Flow/wiki/Group)
 * [Request](https://github.com/luckymarmot/API-Flow/wiki/Request)
 * [Response](https://github.com/luckymarmot/API-Flow/wiki/Response)
