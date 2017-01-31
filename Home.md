@@ -30,7 +30,7 @@ npm install api-flow --save
 * [ParameterContainer](https://github.com/luckymarmot/API-Flow/wiki/ParameterContainer)
 * [ReferenceContainer](https://github.com/luckymarmot/API-Flow/wiki/ReferenceContainer)
 
-**Authentication**
+[**Authentication**](https://github.com/luckymarmot/API-Flow/wiki/Authentication)
 * Basic
 * Digest
 * NTLM
